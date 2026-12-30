@@ -143,9 +143,9 @@ export function Shell() {
             <div style={{ fontSize: 10, letterSpacing: '0.1em', textTransform: 'uppercase' }} className="muted">
               {step.phase}
             </div>
-            <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 800, fontSize: 20, letterSpacing: '-0.02em', lineHeight: 1.15 }}>
+            <h1 style={{ margin: 0, color: 'inherit', fontFamily: 'var(--font-heading)', fontWeight: 800, fontSize: 20, letterSpacing: '-0.02em', lineHeight: 1.15 }}>
               {step.label}
-            </div>
+            </h1>
             <div style={{ fontSize: 12, marginTop: 2, textWrap: 'pretty', maxWidth: '78ch' }} className="muted">
               {step.purpose}
             </div>
