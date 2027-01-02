@@ -17,14 +17,27 @@
         <p>ARO Recalculation recalculates an asset retirement obligation (ARO) portfolio independently from a source system's own extracts, and reports the variance against the figures that system published. It is built for auditors and finance teams testing ARO balances under PS 3280 and similar standards.</p>
         <h2>Nothing leaves your computer</h2>
         <p>There is no server, no database and no sign-in. The extracts are read in your browser and the register is saved in the browser's own storage, so the tool can be run on a client file you are not permitted to upload anywhere. Export the workbook before you close the browser.</p>
-        <h2>The six steps</h2>
+        <h2>What's in the tool</h2>
+        <p>Eleven screens in three stages, plus a <strong>How to use it</strong> guide.</p>
+        <h3>Prepare</h3>
         <ol>
-          <li><strong>Source extracts.</strong> Load the cost estimates, the settlement dates with the reported future and present values, and the interest rate curve. Columns are mapped automatically and shown to you before anything merges.</li>
+          <li><strong>Source extracts.</strong> Load a cost estimate workbook, a reported-values workbook (settlement dates and the future and present values as reported) and an interest rate curve. Any Excel file with the required columns will do, and templates are provided. Each file is staged and its columns mapped and shown before anything merges.</li>
           <li><strong>Imported data.</strong> The extracts as they were read, with mapped columns marked, so every figure ties back to a row in the original workbook.</li>
-          <li><strong>Recalculation.</strong> The independent calculation, obligation by obligation, with the same calculation written out as an Excel formula for any row.</li>
-          <li><strong>Source comparison.</strong> Recalculated against reported figures, per obligation and in total, against tiered materiality, plus a trial balance control total that shows the population is complete.</li>
-          <li><strong>Exceptions and clearance.</strong> Everything that stands between the register and a final recalculation, listed so each item can be cleared.</li>
-          <li><strong>Variance and sign-off.</strong> Why an obligation differs, in two steps that add up to the variance exactly, then the conclusion and who reached it.</li>
+        </ol>
+        <h3>Measure</h3>
+        <ol start="3">
+          <li><strong>Single obligation.</strong> One page for one obligation: set the assumptions, enter the cost estimate and dates, optionally the values another source reported, and read the recalculated present and future values with the variance.</li>
+          <li><strong>Calculation results.</strong> The independent recalculation, obligation by obligation: the cost estimate escalated to the year end, escalated again to settlement, then discounted back at the curve rate for the term. Any row can be opened as the same calculation written in Excel.</li>
+          <li><strong>Results and accretion.</strong> The discount unwinding from the recalculated present value to the future value at settlement, period by period.</li>
+          <li><strong>Source comparison.</strong> The recalculation against the figures the source system reported, per obligation and in total, tested against tiered materiality, with a trial balance control total that shows the population is complete.</li>
+        </ol>
+        <h3>Assure</h3>
+        <ol start="7">
+          <li><strong>Exceptions and clearance.</strong> Everything standing between the register and a final recalculation. Each item checks the live data and clears only when the data that caused it changes.</li>
+          <li><strong>Variance and sign-off.</strong> Why one obligation differs from what the source system reported, in two steps that add up to the variance exactly, then the conclusion and who reached it.</li>
+          <li><strong>Audit trail.</strong> Every change to the register, newest first, so a reviewer can see what changed and when and reproduce the calculation as it stood.</li>
+          <li><strong>Assumptions library.</strong> Inflation and the fiscal year end, set once for every obligation, and the discount rate looked up on the curve at each obligation's term, rounded up to the next whole year.</li>
+          <li><strong>Raw dataset.</strong> The register as stored, per obligation, with CSV, JSON and Excel exports.</li>
         </ol>
         <h2>Results you can put in the working papers</h2>
         <p>Every figure can be exported to Excel, including accretion and the recalculated present values, so the recalculation can be reperformed and filed with the audit or year-end working papers. Until you import your own discount rate curve, the tool uses an illustrative curve and flags every result that depends on it for review.</p>
