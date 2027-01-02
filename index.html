@@ -10,7 +10,28 @@
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="cUzr9t9EzPx9snzQUQRCPw" async></script>
   </head>
   <body>
-    <div id="root"><main style="max-width:640px;margin:48px auto;padding:0 24px;font-family:system-ui,sans-serif;color:#0f172a"><h1>ARO Recalculation: independent testing of asset retirement obligations</h1><p>Recalculate asset retirement obligations independently and test completeness over source-system extracts.</p><p>Review exceptions, check accretion, and export the results to Excel for your working papers.</p><p><a href="https://axiomft.ca/resources/aro-recalculation">Learn more about ARO Recalculation on axiomft.ca</a></p></main></div>
+    <div id="root">
+      <!-- Shown to crawlers and before the app loads; React replaces it on mount. -->
+      <main style="max-width:680px;margin:48px auto;padding:0 24px;font-family:system-ui,sans-serif;color:#0f172a;line-height:1.55">
+        <h1>ARO Recalculation: independent testing of asset retirement obligations</h1>
+        <p>ARO Recalculation recalculates an asset retirement obligation (ARO) portfolio independently from a source system's own extracts, and reports the variance against the figures that system published. It is built for auditors and finance teams testing ARO balances under PS 3280 and similar standards.</p>
+        <h2>Nothing leaves your computer</h2>
+        <p>There is no server, no database and no sign-in. The extracts are read in your browser and the register is saved in the browser's own storage, so the tool can be run on a client file you are not permitted to upload anywhere. Export the workbook before you close the browser.</p>
+        <h2>The six steps</h2>
+        <ol>
+          <li><strong>Source extracts.</strong> Load the cost estimates, the settlement dates with the reported future and present values, and the interest rate curve. Columns are mapped automatically and shown to you before anything merges.</li>
+          <li><strong>Imported data.</strong> The extracts as they were read, with mapped columns marked, so every figure ties back to a row in the original workbook.</li>
+          <li><strong>Recalculation.</strong> The independent calculation, obligation by obligation, with the same calculation written out as an Excel formula for any row.</li>
+          <li><strong>Source comparison.</strong> Recalculated against reported figures, per obligation and in total, against tiered materiality, plus a trial balance control total that shows the population is complete.</li>
+          <li><strong>Exceptions and clearance.</strong> Everything that stands between the register and a final recalculation, listed so each item can be cleared.</li>
+          <li><strong>Variance and sign-off.</strong> Why an obligation differs, in two steps that add up to the variance exactly, then the conclusion and who reached it.</li>
+        </ol>
+        <h2>Results you can put in the working papers</h2>
+        <p>Every figure can be exported to Excel, including accretion and the recalculated present values, so the recalculation can be reperformed and filed with the audit or year-end working papers. Until you import your own discount rate curve, the tool uses an illustrative curve and flags every result that depends on it for review.</p>
+        <p>ARO Recalculation uses the same calculation engine as the <a href="https://axiomft.ca/products/aro-suite">Axiom ARO Suite</a>. For background on the standard, read our <a href="https://axiomft.ca/resources/asset-retirement-obligations-ps-3280">guide to asset retirement obligations under PS 3280</a>.</p>
+        <p><a href="https://axiomft.ca/resources/aro-recalculation">Learn more about ARO Recalculation on axiomft.ca</a></p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
